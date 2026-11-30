@@ -1,0 +1,16 @@
+{
+  "name": "BalletQuizz — le quiz de la danse classique",
+  "short_name": "BalletQuizz",
+  "description": "Vocabulaire, répertoire, danseurs et histoire du ballet : teste-toi et défie tes amis.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf3f4",
+  "theme_color": "#9b2c5f",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
